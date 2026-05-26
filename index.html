@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#143629" />
+  <meta name="description" content="Бизнес-навигатор — цифровой помощник для запуска бизнеса: AI-наставник, мастер запуска, калькуляторы, персональный план и шаблоны документов." />
+  <title>Бизнес‑навигатор — запусти бизнес с понятным планом</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-line" id="scrollLine"></div>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Бизнес-навигатор">
+        <span class="brand-mark">БН</span>
+        <span>Бизнес‑навигатор</span>
+      </a>
+      <nav class="nav-links" aria-label="Навигация">
+        <a href="#wizard">Мастер</a>
+        <a href="#dashboard">Кабинет</a>
+        <a href="#tools">Калькуляторы</a>
+        <a href="#ai">AI</a>
+        <a href="#templates">Шаблоны</a>
+        <a href="#pricing">Тарифы</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-soft" data-modal="betaModal">Beta</button>
+        <button class="btn btn-main" data-jump="#wizard">Начать</button>
+        <button class="menu" id="menuBtn" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <a href="#wizard">Мастер запуска</a>
+      <a href="#dashboard">Кабинет</a>
+      <a href="#tools">Калькуляторы</a>
+      <a href="#ai">AI-наставник</a>
+      <a href="#templates">Шаблоны</a>
+      <button class="btn btn-main" data-modal="betaModal">Записаться в beta</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="live-dot"></span> цифровой помощник предпринимателя</div>
+          <h1>Запусти бизнес <span>без хаоса</span> и случайных советов</h1>
+          <p class="lead">Сервис помогает пройти путь от идеи до первых продаж: выбрать формат бизнеса, собрать понятный маршрут запуска, рассчитать налоги и юнит‑экономику, подготовить бизнес‑план и документы.</p>
+          <div class="hero-actions">
+            <button class="btn btn-main btn-big" data-jump="#wizard">Собрать план запуска</button>
+            <button class="btn btn-soft btn-big" data-jump="#live">Посмотреть продукт</button>
+          </div>
+          <div class="trust-row">
+            <span>15 минут до первого плана</span>
+            <span>без сложного юридического языка</span>
+            <span>данные сохраняются в браузере</span>
+          </div>
+        </div>
+
+        <div class="hero-stage reveal" id="heroStage">
+          <div class="phone-shell">
+            <div class="phone-top">
+              <span>готовность</span>
+              <strong id="heroReadiness">64%</strong>
+            </div>
+            <div class="mini-chart">
+              <i style="height:38%"></i><i style="height:54%"></i><i style="height:47%"></i><i style="height:76%"></i><i style="height:68%"></i><i style="height:88%"></i>
+            </div>
+            <div class="phone-card active"><b>1. Идея</b><small>Опишите нишу и клиента</small></div>
+            <div class="phone-card"><b>2. Регистрация</b><small>ИП / самозанятый / ООО</small></div>
+            <div class="phone-card"><b>3. Финансы</b><small>выручка, прибыль, налоги</small></div>
+            <div class="phone-card"><b>4. Первые продажи</b><small>каналы и план действий</small></div>
+          </div>
+          <div class="floating note-a">AI готовит бизнес‑план</div>
+          <div class="floating note-b">Юнит‑экономика: OK</div>
+          <div class="floating note-c">Beta доступ открыт</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live" class="section-pad soft-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="label">Живой продукт</span>
+            <h2>Продукт для реального запуска бизнеса</h2>
+          </div>
+          <p>На одной платформе собраны сценарии, которые нужны на старте: проверка идеи, финансовые расчёты, AI‑наставник, библиотека шаблонов, тарифы, заявки в beta и личный кабинет.</p>
+        </div>
+        <div class="live-grid">
+          <article class="live-photo reveal">
+            <img src="assets/freelancer.jpeg" alt="Фрилансер планирует регистрацию бизнеса" />
+            <div class="live-badge"><span></span> live</div>
+            <div class="photo-caption"><b>Фрилансер</b><small>хочет выйти из серой зоны и не ошибиться с налогами</small></div>
+          </article>
+          <article class="product-panel reveal">
+            <img src="assets/app-preview.jpg" alt="Интерфейс приложения Бизнес-навигатор" />
+            <div class="scan-line"></div>
+          </article>
+          <article class="live-photo reveal delay-1">
+            <img src="assets/shop-owner.jpeg" alt="Владелец сувенирной лавки" />
+            <div class="live-badge"><span></span> live</div>
+            <div class="photo-caption"><b>Микробизнес</b><small>нужны документы, учёт и спокойный запуск</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section-pad">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">Личный кабинет</span><h2>Панель готовности к запуску</h2></div>
+          <p>Кабинет показывает прогресс запуска, ближайшие задачи, риски, уведомления и сохранённый план действий.</p>
+        </div>
+        <div class="dashboard-grid">
+          <div class="dash-card score-card reveal">
+            <div class="circle-score" id="dashScore" style="--p:64"><span>64%</span></div>
+            <h3>Готовность бизнеса</h3>
+            <p id="dashAdvice">Пройдите мастер запуска, чтобы получить персональный план.</p>
+            <button class="btn btn-main" data-jump="#wizard">Улучшить показатель</button>
+          </div>
+          <div class="dash-card reveal">
+            <h3>Дорожная карта</h3>
+            <div class="roadmap" id="roadmap"></div>
+          </div>
+          <div class="dash-card reveal">
+            <h3>Уведомления</h3>
+            <div class="notifications" id="notifications"></div>
+            <button class="btn btn-soft full-btn" id="resetDemo">Очистить данные</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wizard" class="section-pad soft-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">Умный мастер</span><h2>Собери персональный маршрут запуска</h2></div>
+          <p>Ответьте на вопросы — сайт подберёт форму бизнеса, документы, риски, первые шаги и сгенерирует мини бизнес‑план.</p>
+        </div>
+
+        <div class="wizard-card reveal">
+          <div class="steps-head">
+            <button class="step-tab active" data-step="0">1. Идея</button>
+            <button class="step-tab" data-step="1">2. Формат</button>
+            <button class="step-tab" data-step="2">3. Деньги</button>
+            <button class="step-tab" data-step="3">4. Результат</button>
+          </div>
+
+          <form id="wizardForm">
+            <div class="step active" data-step-panel="0">
+              <div class="form-grid">
+                <label>Бизнес‑идея или ниша <input id="idea" name="idea" placeholder="например: студия дизайна, кофейня, сувенирная лавка" required></label>
+                <label>Город / регион <input id="city" name="city" placeholder="например: Москва, Казань, онлайн" required></label>
+                <label>Кто клиент? <input id="target" name="target" placeholder="например: малый бизнес, студенты, туристы"></label>
+                <label>Опыт в бизнесе <select id="experience" name="experience"><option value="0">Нет опыта</option><option value="1">Есть первые продажи</option><option value="2">Уже работаю, хочу оформить</option></select></label>
+              </div>
+              <div class="step-actions"><button type="button" class="btn btn-main next-step">Дальше</button></div>
+            </div>
+
+            <div class="step" data-step-panel="1">
+              <div class="form-grid">
+                <label>Будут сотрудники? <select id="employees" name="employees"><option value="no">Нет</option><option value="soon">Планируются</option><option value="yes">Да</option></select></label>
+                <label>Будут партнёры/соучредители? <select id="partners" name="partners"><option value="no">Нет</option><option value="yes">Да</option></select></label>
+                <label>Как будете принимать оплату? <select id="payments" name="payments"><option value="online">Онлайн</option><option value="cash">Наличные</option><option value="both">Онлайн и наличные</option><option value="b2b">По счёту от компаний</option></select></label>
+                <label>Нужен ли офис/точка? <select id="place" name="place"><option value="no">Нет, работаю онлайн</option><option value="maybe">Позже</option><option value="yes">Да, нужна точка</option></select></label>
+              </div>
+              <div class="step-actions"><button type="button" class="btn btn-soft prev-step">Назад</button><button type="button" class="btn btn-main next-step">Дальше</button></div>
+            </div>
+
+            <div class="step" data-step-panel="2">
+              <div class="form-grid">
+                <label>Стартовый бюджет, ₽ <input id="budget" type="number" value="50000" min="0"></label>
+                <label>Цена продукта/услуги, ₽ <input id="price" type="number" value="2500" min="0"></label>
+                <label>Клиентов в месяц <input id="clients" type="number" value="20" min="0"></label>
+                <label>Постоянные расходы в месяц, ₽ <input id="fixedCosts" type="number" value="25000" min="0"></label>
+              </div>
+              <div class="step-actions"><button type="button" class="btn btn-soft prev-step">Назад</button><button type="submit" class="btn btn-main">Сгенерировать план</button></div>
+            </div>
+
+            <div class="step" data-step-panel="3">
+              <div id="planResult" class="result-box empty">
+                Заполните мастер — здесь появится персональный план запуска.
+              </div>
+              <div class="step-actions wrap-buttons">
+                <button type="button" class="btn btn-soft" id="downloadPlan">Скачать план</button>
+                <button type="button" class="btn btn-soft" id="printPlan">Экспорт в PDF</button>
+                <button type="button" class="btn btn-main" data-modal="betaModal">Оставить beta‑заявку</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="section-pad">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">Инструменты</span><h2>Калькуляторы и проверка идеи</h2></div>
+          <p>Все блоки интерактивные: меняйте цифры, проверяйте гипотезы, считайте прибыль и готовность идеи.</p>
+        </div>
+        <div class="tools-grid">
+          <article class="tool-card reveal">
+            <h3>Калькулятор формы бизнеса</h3>
+            <p>Быстрая рекомендация: самозанятый, ИП или ООО.</p>
+            <div class="mini-form">
+              <label>Сотрудники <select id="formEmployees"><option value="0">нет</option><option value="1">есть/будут</option></select></label>
+              <label>Партнёры <select id="formPartners"><option value="0">нет</option><option value="1">есть</option></select></label>
+              <label>B2B‑клиенты <select id="formB2B"><option value="0">нет</option><option value="1">да</option></select></label>
+            </div>
+            <button class="btn btn-main full-btn" id="calcForm">Подобрать форму</button>
+            <div class="answer" id="formAnswer">Ответ появится здесь.</div>
+          </article>
+
+          <article class="tool-card reveal">
+            <h3>Налоговый калькулятор</h3>
+            <p>Упрощённая оценка. Не заменяет консультацию бухгалтера.</p>
+            <div class="mini-form">
+              <label>Форма <select id="taxType"><option value="self">Самозанятый 4–6%</option><option value="ip6">ИП УСН 6%</option><option value="ip15">ИП УСН 15% с прибыли</option></select></label>
+              <label>Выручка/мес, ₽ <input id="taxRevenue" type="number" value="120000"></label>
+              <label>Расходы/мес, ₽ <input id="taxCosts" type="number" value="45000"></label>
+            </div>
+            <button class="btn btn-main full-btn" id="calcTax">Посчитать</button>
+            <div class="answer" id="taxAnswer">Введите данные и нажмите «Посчитать».</div>
+          </article>
+
+          <article class="tool-card reveal">
+            <h3>Юнит‑экономика</h3>
+            <p>CAC, LTV, прибыль и точка безубыточности.</p>
+            <div class="mini-form">
+              <label>Цена, ₽ <input id="unitPrice" type="number" value="2990"></label>
+              <label>Себестоимость, ₽ <input id="unitCost" type="number" value="800"></label>
+              <label>Реклама/мес, ₽ <input id="unitAds" type="number" value="30000"></label>
+              <label>Новые клиенты <input id="unitClients" type="number" value="40"></label>
+              <label>Повторных покупок <input id="unitRepeats" type="number" value="2"></label>
+            </div>
+            <button class="btn btn-main full-btn" id="calcUnit">Рассчитать</button>
+            <div class="answer metrics" id="unitAnswer">Показатели появятся здесь.</div>
+          </article>
+
+          <article class="tool-card wide reveal">
+            <h3>Проверка бизнес‑идеи</h3>
+            <p>Сервис оценивает идею по ясности, спросу, сложности запуска, конкуренции и финансовой логике.</p>
+            <div class="idea-checker">
+              <textarea id="ideaText" placeholder="Опишите идею: что продаём, кому, где и почему купят"></textarea>
+              <div>
+                <label>Есть первые клиенты? <select id="firstClients"><option value="0">нет</option><option value="1">есть интерес</option><option value="2">есть продажи</option></select></label>
+                <label>Конкурентов много? <select id="competition"><option value="2">мало</option><option value="1">средне</option><option value="0">много</option></select></label>
+                <label>Стартовые расходы <select id="startDifficulty"><option value="2">низкие</option><option value="1">средние</option><option value="0">высокие</option></select></label>
+                <button class="btn btn-main full-btn" id="checkIdea">Оценить идею</button>
+              </div>
+            </div>
+            <div class="idea-result" id="ideaResult"><b>Индекс готовности:</b> пока не рассчитан.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" class="section-pad soft-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">AI‑наставник</span><h2>Ассистент для первых решений</h2></div>
+          <p>AI‑наставник помогает принимать первые решения: объясняет регистрацию простым языком, предлагает план действий, разбирает риски и помогает улучшить бизнес‑идею.</p>
+        </div>
+        <div class="ai-grid">
+          <div class="chat-card reveal">
+            <div class="chat-log" id="chatLog">
+              <div class="bot msg">Привет! Я помогу выбрать форму бизнеса, составить план, проверить идею или посчитать первые шаги. Напиши вопрос.</div>
+            </div>
+            <div class="quick-prompts">
+              <button data-prompt="Помоги выбрать между самозанятостью, ИП и ООО">Форма бизнеса</button>
+              <button data-prompt="Составь мини бизнес-план для моей идеи">Бизнес‑план</button>
+              <button data-prompt="Какие ошибки чаще всего делают новички?">Ошибки новичков</button>
+              <button data-prompt="Сделай план продвижения на 30 дней">Продвижение</button>
+            </div>
+            <form class="chat-form" id="chatForm">
+              <input id="chatInput" placeholder="Спросите AI‑наставника..." autocomplete="off" />
+              <button class="btn btn-main">Отправить</button>
+            </form>
+          </div>
+          <div class="connect-card reveal">
+            <h3>Что умеет AI‑наставник</h3>
+            <div class="ai-feature-list">
+              <div><b>01</b><span>объясняет, что выбрать: самозанятость, ИП или ООО</span></div>
+              <div><b>02</b><span>собирает мини бизнес‑план по нише, городу и бюджету</span></div>
+              <div><b>03</b><span>предупреждает о рисках: налоги, документы, расходы, спрос</span></div>
+              <div><b>04</b><span>предлагает первые действия на 7–14 дней</span></div>
+            </div>
+            <button class="btn btn-main full-btn" data-jump="#wizard">Собрать план запуска</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="templates" class="section-pad">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">Библиотека</span><h2>Шаблоны для запуска</h2></div>
+          <p>Готовые файлы создаются прямо на сайте: чек‑лист, бизнес‑план, таблица конкурентов, УТП и контент‑план.</p>
+        </div>
+        <div class="template-grid" id="templateGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-pad soft-block">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">Ошибки новичков</span><h2>Что сервис помогает не забыть</h2></div>
+          <p>Эти риски встроены в мастер, чек‑листы и рекомендации.</p>
+        </div>
+        <div class="mistakes">
+          <div class="mistake reveal"><b>01</b><span>Не посчитать постоянные расходы</span></div>
+          <div class="mistake reveal"><b>02</b><span>Выбрать форму бизнеса без понимания клиентов</span></div>
+          <div class="mistake reveal"><b>03</b><span>Начать рекламу без проверки спроса</span></div>
+          <div class="mistake reveal"><b>04</b><span>Забыть про документы, налоги и сроки</span></div>
+          <div class="mistake reveal"><b>05</b><span>Не вести учёт заявок, продаж и повторных покупок</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section-pad">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="label">Монетизация</span><h2>Тарифы и подписка</h2></div>
+          <p>Тарифы построены вокруг ценности сервиса: базовый маршрут доступен бесплатно, а расширенные функции открываются в Premium и Pro.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Free</h3><div class="price">0 ₽</div><p>Первичный маршрут, чек‑лист, базовые расчёты.</p><button class="btn btn-soft full-btn">Уже доступно</button></article>
+          <article class="price-card featured reveal">
+            <div class="ribbon">популярно</div><h3>Premium</h3><div class="price">299 ₽/мес</div><p>AI‑наставник, шаблоны, экспорт плана, расширенные подсказки.</p><button class="btn btn-main full-btn" data-modal="paymentModal">Оформить Premium</button></article>
+          <article class="price-card reveal">
+            <h3>Pro</h3><div class="price">990 ₽/мес</div><p>Консультации, B2B‑пакеты, расширенная аналитика.</p><button class="btn btn-soft full-btn" data-modal="betaModal">Оставить заявку</button></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><b>Бизнес‑навигатор</b><p>Цифровой помощник для тех, кто хочет открыть своё дело без хаоса, сложных терминов и лишних ошибок.</p></div>
+      <div><button class="btn btn-main" data-jump="#wizard">Пройти мастер</button></div>
+    </div>
+  </footer>
+
+  <div class="modal" id="betaModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" data-close>×</button>
+      <h2>Запись в beta</h2>
+      <p>Оставьте заявку — мы пригласим вас в ранний доступ и поможем собрать первый маршрут запуска.</p>
+      <form id="betaForm" class="form-grid">
+        <label>Имя <input name="name" required placeholder="Алексей"></label>
+        <label>Email <input name="email" type="email" required placeholder="mail@example.com"></label>
+        <label>Сегмент <select name="segment"><option>Фрилансер</option><option>Студент</option><option>Микробизнес</option><option>B2B-партнёр</option></select></label>
+        <label>Идея <input name="idea" placeholder="какой бизнес хотите открыть"></label>
+        <button class="btn btn-main full-btn" type="submit">Отправить заявку</button>
+        <button class="btn btn-soft full-btn" type="button" id="downloadLeads">Скачать CSV заявок</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="paymentModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" data-close>×</button>
+      <h2>Оплата Premium</h2>
+      <p>После оформления Premium открываются расширенные рекомендации, шаблоны и статус подписки в личном кабинете.</p>
+      <form id="paymentForm" class="form-grid">
+        <label>Тариф <select name="plan"><option>Premium — 299 ₽/мес</option><option>Pro — 990 ₽/мес</option></select></label>
+        <label>Карта <input required inputmode="numeric" placeholder="4242 4242 4242 4242"></label>
+        <label>Срок <input required placeholder="12/29"></label>
+        <label>CVV <input required inputmode="numeric" placeholder="123"></label>
+        <button class="btn btn-main full-btn" type="submit">Оплатить Premium</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

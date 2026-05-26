@@ -1,0 +1,10 @@
+{
+  "name": "Бизнес-навигатор",
+  "short_name": "БН",
+  "description": "Цифровой помощник для запуска бизнеса с нуля",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f0e6",
+  "theme_color": "#143629",
+  "icons": []
+}
